@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPG Teacher E-Portfolio | Cosmic Journey</title>
+    
+    <!-- Google Fonts: Futuristic, Handwriting, Clean Sans-serif, Mono Accent -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&family=Azeret+Mono:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS (Animate On Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== PARTICLE BACKGROUND CANVAS ========== -->
+    <canvas id="starfield"></canvas>
+    
+    <!-- ========== STICKY NAVBAR WITH LANGUAGE TOGGLE ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <!-- University Logo: Replace 'logo-universitas.png' with your actual university logo file -->
+            <div class="navbar-logo">
+                <img src="logo-universitas.png" alt="University Logo" class="uni-logo" title="Replace with your university logo (logo-universitas.png)">
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#profile" class="nav-link" data-i18n="nav_profile">Profil</a></li>
+                <li><a href="#documentation" class="nav-link" data-i18n="nav_documentation">Dokumentasi</a></li>
+                <li><a href="#artifacts" class="nav-link" data-i18n="nav_artifacts">Analisis Artefak</a></li>
+                <li><a href="#assessment" class="nav-link" data-i18n="nav_assessment">Penilaian</a></li>
+                <li><a href="#model" class="nav-link" data-i18n="nav_model">Model Guru</a></li>
+            </ul>
+            
+            <!-- Language Toggle Button -->
+            <div class="language-toggle">
+                <button class="lang-btn active" id="langEN" data-lang="en">EN</button>
+                <button class="lang-btn" id="langID" data-lang="id">ID</button>
+            </div>
+            
+            <!-- Mobile Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- ========== SECTION 1: PROFIL MAHASISWA (COSMIC IDENTITY) ========== -->
+    <section id="profile" class="section hero-section">
+        <div class="hero-content" data-aos="fade-up">
+            <h1 class="hero-title" data-i18n="hero_title">Welcome to My Cosmic Journey</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">Professional Education E-Portfolio</p>
+        </div>
+        
+        <div class="profile-container">
+            <!-- Student Profile Photo: Replace 'foto-profil.jpg' with your actual profile photo -->
+            <div class="profile-photo-frame" data-aos="zoom-in">
+                <img src="foto-profil.jpg" alt="Student Profile" class="profile-photo" title="Replace with your profile photo (foto-profil.jpg)">
+                <div class="glow-ring"></div>
+            </div>
+            
+            <div class="profile-content">
+                <!-- Name and Title Section -->
+                <h2 class="profile-name" data-i18n="profile_name">Erna Budiarti</h2>
+                <p class="profile-title" data-i18n="profile_title">PPG Teacher | Professional Educator</p>
+                
+                <!-- Origin and Hometown Uniqueness (Handwriting Font) -->
+                <div class="origin-story" data-aos="fade-right">
+                    <h3 class="origin-title" data-i18n="origin_title">Asal & Keunikan Daerah</h3>
+                    <p class="origin-text" data-i18n="origin_text">
+                        Berasal dari kota yang kaya akan budaya dan tradisi, saya membawa semangat pembelajaran yang mendalam. 
+                        Setiap pengalaman di daerah asal saya telah membentuk filosofi pengajaran saya yang holistik dan inklusif.
+                    </p>
+                </div>
+                
+                <!-- Inspiration and Core Goals -->
+                <div class="inspiration-block" data-aos="fade-left">
+                    <h3 class="inspiration-title" data-i18n="inspiration_title">Inspirasi & Visi Profesional</h3>
+                    <p class="inspiration-text" data-i18n="inspiration_text">
+                        Tujuan saya adalah menjadi pendidik profesional yang memberdayakan setiap siswa untuk mencapai potensi maksimal mereka. 
+                        Melalui strategi pembelajaran inovatif, saya berkomitmen menciptakan lingkungan belajar yang inspiratif dan inklusif.
+                    </p>
+                </div>
+                
+                <!-- Inspiring Quote in Glowing Constellation Box -->
+                <div class="constellation-quote" data-aos="fade-up">
+                    <div class="quote-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote-text" data-i18n="quote_text">
+                        "Education is the most powerful tool to change the world. Every student is a star waiting to shine."
+                    </p>
+                    <div class="quote-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ========== SECTION 2: DOKUMENTASI KEGIATAN (STELLAR GALLERY) ========== -->
+    <section id="documentation" class="section documentation-section">
+        <div class="section-header" data-aos="fade-down">
+            <h2 class="section-title" data-i18n="doc_title">Dokumentasi Kegiatan</h2>
+            <p class="section-subtitle" data-i18n="doc_subtitle">Stellar Gallery of Teaching Activities</p>
+        </div>
+        
+        <div class="gallery-container">
+            <!-- Image Card 1: Replace 'dokumentasi-ppl1.jpg' with your actual image file -->
+            <div class="gallery-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="gallery-image-wrapper">
+                    <img src="dokumentasi-ppl1.jpg" alt="Activity Documentation 1" class="gallery-image" title="Replace with your activity photo (dokumentasi-ppl1.jpg)">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(0)">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="gallery-caption" data-i18n="doc_caption1">Aktivitas Pembelajaran 1</div>
+            </div>
+            
+            <!-- Image Card 2: Replace 'dokumentasi-ppl2.jpg' with your actual image file -->
+            <div class="gallery-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="gallery-image-wrapper">
+                    <img src="dokumentasi-ppl2.jpg" alt="Activity Documentation 2" class="gallery-image" title="Replace with your activity photo (dokumentasi-ppl2.jpg)">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(1)">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="gallery-caption" data-i18n="doc_caption2">Aktivitas Pembelajaran 2</div>
+            </div>
+            
+            <!-- Image Card 3: Replace 'dokumentasi-ppl3.jpg' with your actual image file -->
+            <div class="gallery-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="gallery-image-wrapper">
+                    <img src="dokumentasi-ppl3.jpg" alt="Activity Documentation 3" class="gallery-image" title="Replace with your activity photo (dokumentasi-ppl3.jpg)">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(2)">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="gallery-caption" data-i18n="doc_caption3">Aktivitas Pembelajaran 3</div>
+            </div>
+            
+            <!-- Image Card 4: Replace 'dokumentasi-ppl4.jpg' with your actual image file -->
+            <div class="gallery-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="gallery-image-wrapper">
+                    <img src="dokumentasi-ppl4.jpg" alt="Activity Documentation 4" class="gallery-image" title="Replace with your activity photo (dokumentasi-ppl4.jpg)">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(3)">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="gallery-caption" data-i18n="doc_caption4">Aktivitas Pembelajaran 4</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ========== LIGHTBOX MODAL FOR GALLERY ========== -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="Zoomed Image">
+    </div>
+    
+    <!-- ========== SECTION 3: ANALISIS ARTEFAK (THE CORE NEBULA) ========== -->
+    <section id="artifacts" class="section artifacts-section">
+        <div class="section-header" data-aos="fade-down">
+            <h2 class="section-title" data-i18n="artifact_title">Analisis Artefak</h2>
+            <p class="section-subtitle" data-i18n="artifact_subtitle">Comprehensive Artifact Analysis & Reflection</p>
+        </div>
+        
+        <div class="artifacts-grid">
+            <!-- Artifact Card 1: Kendala (Constraints) with Glassmorphism -->
+            <div class="artifact-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="artifact-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h3 class="artifact-name" data-i18n="constraint_title">Kendala</h3>
+                <p class="artifact-description" data-i18n="constraint_desc">
+                    Identifikasi tantangan dan hambatan yang dihadapi dalam proses pembelajaran, 
+                    serta strategi mitigasi yang diterapkan untuk mengatasinya.
+                </p>
+            </div>
+            
+            <!-- Artifact Card 2: Teori Pedagogi (Pedagogical Theory) with Glassmorphism -->
+            <div class="artifact-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="artifact-icon">
+                    <i class="fas fa-book"></i>
+                </div>
+                <h3 class="artifact-name" data-i18n="theory_title">Teori Pedagogi</h3>
+                <p class="artifact-description" data-i18n="theory_desc">
+                    Penerapan teori-teori pembelajaran terkini dan pendekatan pedagogis yang mendukung 
+                    pengembangan kompetensi siswa secara menyeluruh.
+                </p>
+            </div>
+            
+            <!-- Artifact Card 3: Faktor Keberhasilan (Success Factors) with Glassmorphism -->
+            <div class="artifact-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="artifact-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3 class="artifact-name" data-i18n="success_title">Faktor Keberhasilan</h3>
+                <p class="artifact-description" data-i18n="success_desc">
+                    Analisis mendalam tentang faktor-faktor yang berkontribusi pada kesuksesan pembelajaran 
+                    dan pencapaian target pembelajaran siswa.
+                </p>
+            </div>
+            
+            <!-- Artifact Card 4: Perubahan Komponen (Component Modifications) with Glassmorphism -->
+            <div class="artifact-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="artifact-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <h3 class="artifact-name" data-i18n="modification_title">Perubahan Komponen</h3>
+                <p class="artifact-description" data-i18n="modification_desc">
+                    Penyesuaian dan modifikasi komponen pembelajaran berdasarkan evaluasi formatif 
+                    dan umpan balik dari siswa serta rekan sejawat.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ========== SECTION 4: LAMPIRAN & PENILAIAN (SIKLUS 1, 2, 3) ========== -->
+    <section id="assessment" class="section assessment-section">
+        <div class="section-header" data-aos="fade-down">
+            <h2 class="section-title" data-i18n="assessment_title">Lampiran & Penilaian</h2>
+            <p class="section-subtitle" data-i18n="assessment_subtitle">Assessment Instruments & Documentation</p>
+        </div>
+        
+        <div class="assessment-container">
+            <!-- Assessment Tabs for Siklus 1, 2, 3 -->
+            <div class="assessment-tabs" data-aos="fade-right">
+                <button class="tab-btn active" onclick="switchTab(1)" data-i18n="cycle_1">Siklus 1</button>
+                <button class="tab-btn" onclick="switchTab(2)" data-i18n="cycle_2">Siklus 2</button>
+                <button class="tab-btn" onclick="switchTab(3)" data-i18n="cycle_3">Siklus 3</button>
+            </div>
+            
+            <!-- Assessment Content for Each Cycle -->
+            <div class="assessment-content active" id="tab-1">
+                <div class="assessment-grid">
+                    <!-- Score Badge 1 -->
+                    <div class="score-badge" data-aos="zoom-in">
+                        <div class="score-value">85</div>
+                        <p class="score-label" data-i18n="score_label">Perangkat</p>
+                    </div>
+                    
+                    <!-- Score Badge 2 -->
+                    <div class="score-badge" data-aos="zoom-in">
+                        <div class="score-value">88</div>
+                        <p class="score-label" data-i18n="practice_label">Praktik</p>
+                    </div>
+                </div>
+                
+                <!-- PDF Downloads: Replace filenames with your actual PDF files -->
+                <div class="pdf-section" data-aos="fade-up">
+                    <h4 class="pdf-title" data-i18n="pdf_downloads">Unduh Instrumen Penilaian</h4>
+                    
+                    <!-- PDF Button 1: Replace 'lampiran7-penilaian-perangkat.pdf' with your actual PDF file -->
+                    <a href="lampiran7-penilaian-perangkat.pdf" class="pdf-btn" download title="Download instrument assessment file (lampiran7-penilaian-perangkat.pdf)">
+                        <i class="fas fa-file-pdf"></i>
+                        <span data-i18n="pdf_device">Penilaian Perangkat</span>
+                    </a>
+                    
+                    <!-- PDF Button 2: Replace 'lampiran8-penilaian-praktik.pdf' with your actual PDF file -->
+                    <a href="lampiran8-penilaian-praktik.pdf" class="pdf-btn" download title="Download practice assessment file (lampiran8-penilaian-praktik.pdf)">
+                        <i class="fas fa-file-pdf"></i>
+                        <span data-i18n="pdf_practice">Penilaian Praktik</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Repeat for Siklus 2 and 3 -->
+            <div class="assessment-content" id="tab-2">
+                <div class="assessment-grid">
+                    <div class="score-badge" data-aos="zoom-in">
+                        <div class="score-value">90</div>
+                        <p class="score-label" data-i18n="score_label">Perangkat</p>
+                    </div>
+                    <div class="score-badge" data-aos="zoom-in">
+                        <div class="score-value">92</div>
+                        <p class="score-label" data-i18n="practice_label">Praktik</p>
+                    </div>
+                </div>
+                <div class="pdf-section" data-aos="fade-up">
+                    <h4 class="pdf-title" data-i18n="pdf_downloads">Unduh Instrumen Penilaian</h4>
+                    <a href="lampiran7-penilaian-perangkat.pdf" class="pdf-btn" download title="Download instrument assessment file (lampiran7-penilaian-perangkat.pdf)">
+                        <i class="fas fa-file-pdf"></i>
+                        <span data-i18n="pdf_device">Penilaian Perangkat</span>
+                    </a>
+                    <a href="lampiran8-penilaian-praktik.pdf" class="pdf-btn" download title="Download practice assessment file (lampiran8-penilaian-praktik.pdf)">
+                        <i class="fas fa-file-pdf"></i>
+                        <span data-i18n="pdf_practice">Penilaian Praktik</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="assessment-content" id="tab-3">
+                <div class="assessment-grid">
+                    <div class="score-badge" data-aos="zoom-in">
+                        <div class="score-value">95</div>
+                        <p class="score-label" data-i18n="score_label">Perangkat</p>
+                    </div>
+                    <div class="score-badge" data-aos="zoom-in">
+                        <div class="score-value">96</div>
+                        <p class="score-label" data-i18n="practice_label">Praktik</p>
+                    </div>
+                </div>
+                <div class="pdf-section" data-aos="fade-up">
+                    <h4 class="pdf-title" data-i18n="pdf_downloads">Unduh Instrumen Penilaian</h4>
+                    <a href="lampiran7-penilaian-perangkat.pdf" class="pdf-btn" download title="Download instrument assessment file (lampiran7-penilaian-perangkat.pdf)">
+                        <i class="fas fa-file-pdf"></i>
+                        <span data-i18n="pdf_device">Penilaian Perangkat</span>
+                    </a>
+                    <a href="lampiran8-penilaian-praktik.pdf" class="pdf-btn" download title="Download practice assessment file (lampiran8-penilaian-praktik.pdf)">
+                        <i class="fas fa-file-pdf"></i>
+                        <span data-i18n="pdf_practice">Penilaian Praktik</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ========== SECTION 5: MODEL GURU MASA DEPAN (THE NORTH STAR MISSION) ========== -->
+    <section id="model" class="section model-section">
+        <div class="section-header" data-aos="fade-down">
+            <h2 class="section-title" data-i18n="model_title">Model Guru Masa Depan</h2>
+            <p class="section-subtitle" data-i18n="model_subtitle">The North Star Mission & Professional Development Roadmap</p>
+        </div>
+        
+        <!-- Interactive Star Constellation Roadmap -->
+        <div class="constellation-roadmap" data-aos="fade-up">
+            <svg class="constellation-svg" viewBox="0 0 800 500">
+                <defs>
+                    <linearGradient id="starGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#00D9FF;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#FF006E;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                
+                <!-- Connection Lines Between Stars -->
+                <line x1="100" y1="100" x2="300" y2="150" stroke="url(#starGradient)" stroke-width="2" opacity="0.5"/>
+                <line x1="300" y1="150" x2="500" y2="100" stroke="url(#starGradient)" stroke-width="2" opacity="0.5"/>
+                <line x1="500" y1="100" x2="700" y2="200" stroke="url(#starGradient)" stroke-width="2" opacity="0.5"/>
+                <line x1="700" y1="200" x2="400" y2="400" stroke="url(#starGradient)" stroke-width="2" opacity="0.5"/>
+                
+                <!-- Star Nodes -->
+                <circle cx="100" cy="100" r="15" fill="url(#starGradient)" class="constellation-star"/>
+                <circle cx="300" cy="150" r="15" fill="url(#starGradient)" class="constellation-star"/>
+                <circle cx="500" cy="100" r="15" fill="url(#starGradient)" class="constellation-star"/>
+                <circle cx="700" cy="200" r="15" fill="url(#starGradient)" class="constellation-star"/>
+                <circle cx="400" cy="400" r="20" fill="url(#starGradient)" class="constellation-star north-star"/>
+            </svg>
+        </div>
+        
+        <!-- Roadmap Stages -->
+        <div class="roadmap-stages">
+            <!-- Stage 1: Misi -->
+            <div class="roadmap-card" data-aos="fade-right">
+                <div class="stage-number">01</div>
+                <h4 class="stage-title" data-i18n="mission_title">Misi Profesional</h4>
+                <p class="stage-description" data-i18n="mission_desc">
+                    Memberdayakan setiap siswa untuk menjadi individu yang mandiri, kreatif, 
+                    dan berkontribusi positif kepada masyarakat melalui pembelajaran yang inklusif dan inspiratif.
+                </p>
+            </div>
+            
+            <!-- Stage 2: Kompetensi -->
+            <div class="roadmap-card" data-aos="fade-up">
+                <div class="stage-number">02</div>
+                <h4 class="stage-title" data-i18n="competence_title">Kompetensi Inti</h4>
+                <p class="stage-description" data-i18n="competence_desc">
+                    Menguasai pedagogi modern, teknologi pendidikan, manajemen kelas, dan kemampuan 
+                    mengadaptasi strategi pembelajaran sesuai kebutuhan siswa yang beragam.
+                </p>
+            </div>
+            
+            <!-- Stage 3: Karakter -->
+            <div class="roadmap-card" data-aos="fade-left">
+                <div class="stage-number">03</div>
+                <h4 class="stage-title" data-i18n="character_title">Karakter Guru Profesional</h4>
+                <p class="stage-description" data-i18n="character_desc">
+                    Integritas, empati, komitmen berkelanjutan pada pembelajaran, kolaboratif, 
+                    dan memiliki passion untuk membuat perbedaan dalam kehidupan siswa.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Personal Logo/Watermark: Replace 'logo-pribadi.png' with your personal logo/watermark -->
+            <div class="footer-logo">
+                <img src="logo-pribadi.png" alt="Personal Watermark" class="personal-logo" title="Replace with your personal logo/watermark (logo-pribadi.png)">
+            </div>
+            
+            <p class="footer-text" data-i18n="footer_text">
+                © 2024 PPG Teacher E-Portfolio. All rights reserved. | Crafted with passion for education.
+            </p>
+            
+            <div class="footer-socials">
+                <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ========== SCRIPTS ========== -->
+    
+    <!-- AOS Library for Scroll Animations -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
